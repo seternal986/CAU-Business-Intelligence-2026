@@ -1,8 +1,0 @@
-Global/
-├── README.md              ← project overview, method, status, how to run
-├── requirements.txt
-├── notebooks/             ← YouTube collection notebook + Reddit notebook
-├── proposal/              ← your team proposal deck
-├── presentation/          ← today's data progress slide
-├── data/README.md         ← comment counts only (no actual comments)
-└── report/README.md       ← placeholder for the final report
